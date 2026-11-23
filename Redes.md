@@ -1,12 +1,12 @@
 ---
 Página do PDF:
-  - "35"
+  - "44"
 ---
-# Protocolos de comunicação
-## O que é?
+# 1. Protocolos de comunicação
+## 1.1 O que é?
 É a maneira da qual os dispositivos se comunicam através da rede.
 
-## Tipos de protocolo
+## 1.2 Tipos de protocolo
 
 - **HTTP:** provavelmente o protocolo mais utilizado do mundo. Com ele, pode ser transmitido: hipertexto, áudio, vídeo, imagens e diversos outros tipos de formato.
 - **SMTP:** mecanismo padrão de emails.
@@ -20,12 +20,12 @@ Página do PDF:
 - **ARP:** protocolo que linka o endereço IP com o endereço MAC.
 - **RARP:** protocolo que mapeia um endereço MAC a um endereço IP.
 
-## Endereçamento IP
+## 1.3 Endereçamento IP
 O endereço IP é divido em duas partes: os 6 primeiros números identificam a rede e os 6 últimos identificam o host.
 
 Cada separação do IP é chamada de octeto (**192.168.002.001** -> 4 octetos). É chamado de octetos pois possuem ***8*** bits, indo de ***00000000*** até ***11111111*** (*binário*). Eles alcançam o range de ***0*** até ***255***.
 
-### Classes de IP
+### 1.3.1 Classes de IP
 O IP é divido em várias classes indo de A até E, sendo D e E apenas para expansões futuras. 
 
 A classe do IP é definida por qual octeto irá identificar a rede (não o host). 
@@ -34,17 +34,34 @@ A classe do IP é definida por qual octeto irá identificar a rede (não o host)
 - **Classe B:** Os dois primeiros octetos identificam a rede e os outros dois identificam o host.
 - **Classe C:** Os três primeiros são identificações da *rede* e apenas o último é identificação do *host*.
 
-# Outras notas
-## Um pouco sobre DNS
-Há uma confusão natural sobre o *protocolo DNS* e a *configuração de DNS* feita no aparelho. Basicamente, DNS é o protocolo usado para **traduzir o domínio em um IP** para que ele possa ser acessível na web.
+# 2. Elementos ativos de rede
+Quando falamos de elementos ativos de rede, estamos falando sobre componentes que nos ajudam ou fazem com que as redes funcionem
 
-A configuração de DNS que fazemos no dispositivo é o apontamento para um servidor que vai fazer essa *"tradução"*. 
+## 2.1 Hub
+O Hub não faz filtro, ele recebe e envia dados através de suas portas para todos os hosts conectados.
 
-Por exemplo: eu uso um DNS específico que retira os ads da rede. Configuro ele nos aparelhos e no roteador (o que é redundante). 
+## 2.2 Switch
+O Switch faz o filtro dos dados que são enviados para cada host, o que torna seu uso mais performático e eficaz para redes com vários aparelhos.
 
-O processo é o seguinte: aparelho faz a requisição -> requisição é enviada para o servidor DNS configurado -> ele faz a tradução do domínio -> retorna o conteúdo para o aparelho que fez a requisição;
+## 2.3 Roteador
+É a base de toda conexão wireless. É com ele que é feita conexão e retransmissão de dados através de conexões com e sem fio.
 
-## Como funciona o PI Hole
-Basicamente, o PI Hole vai configurar um domínio do servidor que funcionará apenas na rede. Ele cria esse domínio para que o servidor possa ser acessado mais facilmente, porém este não é o único intuito!
+## 2.4 Repetidor
+Pega os dados e retransmite. Usado principalmente para aumentar o range de uma conexão.
 
-O PI Hole também funciona no protocolo DNS, traduzindo sites para o host, mas ele também possui filtros de rede, ou seja, ele pode bloquear ips/domínios indesejados. Isso é interessante, pois é com base nesse serviço que ele consegue fazer o filtro do conteúdo na rede, podendo bloquear ADS ou sites indesejados.
+## 2.5 Ponte/Bridge
+É um repetidor inteligente. Ele consegue ler os quadros que estão sendo passados por uma conexão.
+
+# 3. Internet, intranet e extranet
+Tipos de redes e conexões
+
+## 3.1 Internet
+Vários computadores interligados pelo mundo utilizando o mesmo protocolo (TCP/IP).
+
+## 3.2 Intranet
+Uma rede interna de uma empresa com dados e acessos que funcionam apenas para aqueles que estão previamente conectados a ela.
+
+## 3.3 Extranet
+É uma rede interna que habilita acesso de certos recursos para redes externas, permitindo acesso com base em login ou algum tipo de camada de segurança.
+
+# 4. Redes sem fio
