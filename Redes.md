@@ -65,3 +65,19 @@ Uma rede interna de uma empresa com dados e acessos que funcionam apenas para aq
 É uma rede interna que habilita acesso de certos recursos para redes externas, permitindo acesso com base em login ou algum tipo de camada de segurança.
 
 # 4. Redes sem fio
+São redes sem fio.
+
+## 4.1 WPAN
+Wireless Personal Area Network (**WPAN**) é uma rede pessoal e interna com alcance limitado. Ela é usada principalmente quando se quer estabelecer uma conexão de curta distância. Temos como exemplo o ***bluetooth*** e ***infravermelho***.
+
+### 4.1.1 Bluetooth
+Feito principalmente para substituir os cabos. Usado para trocar dados entre dispositivos
+
+### 4.1.2 Infravermelho
+Infravermelho. Eu já sei como funciona
+
+## 4.2 WLAN
+Conexão sem fio que usa ondas de rádio
+
+### 6.2.1 Rádio
+São
